@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 288｜Codex Emblem: keeps the photo and reduces its subject to one small Neo-Renaissance research emblem, as if an early scholar had catalogued it — one outline, one structural relationship, one symbol, drawn in fine engraving lines and antique ink with slightly irregular hand-drawn contours, optionally with a halo, proportion lines, an axis, small geometric construction or a little classical ornament — on warm ivory and parchment with ochre, dark brown and ink black, plus sparing cobalt, vermilion or teal research marks, small in large whitespace with a short name, number or note like a museum label or old book index in a narrow classical typeface. Not a full manuscript page. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-288 or asks for a classical engraved emblem, codex-style scholarly mark or parchment archive logo from a photo.",
-  "short_description": "典藏徽记：把照片主体收成一枚细钢笔刻线、羊皮纸色的古典研究徽章",
+  "short_description": "星芒圆环·铜版画刻线·自然史图版：把照片主体收成一枚细钢笔刻线、羊皮纸色的古典研究徽章",
   "zh-CN": {
-    "name": "典藏徽记",
+    "name": "星芒圆环·铜版画刻线·自然史图版",
+    "old_name": "典藏徽记",
+    "open": "超市的花生酱罐和焊板子的手，居然套上了星盘圆环和编号。日常杂物一进画，就被当成稀罕标本来测绘了。",
+    "points": [
+      {
+        "title": "电烙铁也配古籍题注",
+        "text": "原照里是男人在杂乱的桌前焊电路板，成品留着握红柄烙铁的手，旁边用英文题了「焊接之手」，还编了号。古籍题注配着局部细节图，硬是把修理活写成了严肃实验。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "素面瓶身照样认得出",
+        "text": "花生酱罐上花哨的商标被换成了素面瓶身，瓶子改用棕墨细线来画，不过深绿罗纹盖和圆肩轮廓都留着。两边再补上花生枝，就算不靠商标，你也认得出是那罐酱。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "做法分三步：先把主体画成羊皮纸上的钢笔刻线，带一点原图色。接着在背后套上圆环、十字轴线和星芒，最后在四周配上古典短编号或剖面小图，物件就成了古籍图版。",
+    "trick_prompt": "羊皮纸底钢笔雕版刻线图，主体简化居中，背后叠同心圆环、十字轴线与星芒；留少量原图色，四周配细窄古典短标题、编号或小符号注释。",
+    "when": "拍纹理清楚、有结构细节的静物特写时用：老树皮、粗毛衣、酱料罐，或者手边的工具。",
     "tagline": "把照片主体收成一枚像古代学者记录过的、细刻线画在羊皮纸色上的研究徽章。",
     "look": "原照片保留；主体只留一个轮廓、一组结构关系、一个象征和一个记忆点，用细钢笔刻线和古典墨线画出，边缘略不规则，有版画纹理和手工痕迹。旁边可加少量圆形光环、比例线、轴线、几何辅助结构或古典小纹样，但整体是一个独立符号，不是缩小的插画。底色是暖象牙、羊皮纸色，配赭石、深棕、墨黑，只用少量钴蓝、朱红或青绿作研究标记。徽记小、留白大，旁边一行细窄优雅的小字，像博物馆标签或古籍索引。",
     "traits": ["古典线描", "知识徽章", "羊皮纸色", "博物馆标签", "极端留白"],
