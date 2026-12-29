@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 288｜Codex Emblem
+# XXD Panel 288｜Starburst Rings · Engraved Linework · Natural History Plate
 
 **Reduces the subject of your photo to one small research emblem in fine engraved line on parchment tones.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A supermarket peanut butter jar and a hand soldering a circuit board suddenly get star chart rings and catalogue numbers. Once everyday things enter the picture, they're mapped like rare specimens.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="Even a soldering iron gets an old book caption"><br><strong>Even a soldering iron gets an old book caption</strong><br>In the soldering image, the original photo shows someone soldering a circuit board at a cluttered desk. The finished image keeps the hand gripping the red-handled iron, adds the title “THE SOLDERING HAND” beside it, and gives it a number. The antique-style caption and tiny detail drawings make a repair job read like a serious experiment.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="You can still recognise the plain jar"><br><strong>You can still recognise the plain jar</strong><br>In the peanut butter image, the jar's busy branding has been removed, leaving a plain jar drawn in fine brown ink lines, while its dark green ribbed lid and rounded shoulders remain. Peanut branches are added on either side. You can recognise the jar without its label.</td>
+  </tr>
+</table>
+
+**Steal this trick:** It's a three-step process. First, draw the subject in fine engraving lines on a parchment ground, keeping a little of the original photo's colour. Then layer concentric rings, cross axes and starbursts behind it. Finish with a short classical caption or a number, or a small sectional drawing around the edges, and the object becomes a plate from an old book.
+
+Copy this line:
+
+> Fine pen-and-engraving linework on a parchment ground, simplified subject centred, concentric rings, cross axes and starbursts layered behind it; retain a little of the image's original colour, with narrow classical short titles, numbers or small symbol annotations around the edges.
+
+**When to use it:** Use it for close-up still lifes with clear textures and structural details: old tree bark, a chunky jumper, a jar of sauce or tools close at hand.
+
+**Formerly:** Codex Emblem<br>**Keywords:** Classical line drawing · Scholarly emblem · Parchment tones · Museum label · Extreme whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 288 prompt.
 
-- **What it looks like:** Your photo stays; the subject keeps only one outline, one structural relationship, one symbol and one memorable detail, drawn in fine pen-engraving and antique ink lines with slightly irregular edges, printmaking texture and visible handwork. A few halos, proportion lines, axes, geometric construction or small classical ornaments may be added, but the whole reads as a standalone symbol, not a shrunken illustration. The ground is warm ivory and parchment with ochre, dark brown and ink black, and only a little cobalt, vermilion or teal for research marks. The emblem is small in wide whitespace, with a line of narrow, elegant lettering like a museum label or an old book index.
-- **Keywords:** Classical line drawing · Scholarly emblem · Parchment tones · Museum label · Extreme whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

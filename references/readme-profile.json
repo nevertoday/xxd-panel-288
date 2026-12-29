@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 288｜Codex Emblem: keeps the photo and reduces its subject to one small Neo-Renaissance research emblem, as if an early scholar had catalogued it — one outline, one structural relationship, one symbol, drawn in fine engraving lines and antique ink with slightly irregular hand-drawn contours, optionally with a halo, proportion lines, an axis, small geometric construction or a little classical ornament — on warm ivory and parchment with ochre, dark brown and ink black, plus sparing cobalt, vermilion or teal research marks, small in large whitespace with a short name, number or note like a museum label or old book index in a narrow classical typeface. Not a full manuscript page. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-288 or asks for a classical engraved emblem, codex-style scholarly mark or parchment archive logo from a photo.",
+  "skill_description": "XXD Panel 288｜Starburst Rings: keeps the photo and reduces its subject to one small Neo-Renaissance research emblem, as if an early scholar had catalogued it — one outline, one structural relationship, one symbol, drawn in fine engraving lines and antique ink with slightly irregular hand-drawn contours, optionally with a halo, proportion lines, an axis, small geometric construction or a little classical ornament — on warm ivory and parchment with ochre, dark brown and ink black, plus sparing cobalt, vermilion or teal research marks, small in large whitespace with a short name, number or note like a museum label or old book index in a narrow classical typeface. Not a full manuscript page. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-288 or asks for a classical engraved emblem, codex-style scholarly mark or parchment archive logo from a photo.",
   "short_description": "星芒圆环·铜版画刻线·自然史图版：把照片主体收成一枚细钢笔刻线、羊皮纸色的古典研究徽章",
   "zh-CN": {
     "name": "星芒圆环·铜版画刻线·自然史图版",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Codex Emblem",
+    "name": "Starburst Rings · Engraved Linework · Natural History Plate",
+    "old_name": "Codex Emblem",
+    "open": "A supermarket peanut butter jar and a hand soldering a circuit board suddenly get star chart rings and catalogue numbers. Once everyday things enter the picture, they're mapped like rare specimens.",
+    "points": [
+      {
+        "title": "Even a soldering iron gets an old book caption",
+        "text": "In the soldering image, the original photo shows someone soldering a circuit board at a cluttered desk. The finished image keeps the hand gripping the red-handled iron, adds the title “THE SOLDERING HAND” beside it, and gives it a number. The antique-style caption and tiny detail drawings make a repair job read like a serious experiment.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "You can still recognise the plain jar",
+        "text": "In the peanut butter image, the jar's busy branding has been removed, leaving a plain jar drawn in fine brown ink lines, while its dark green ribbed lid and rounded shoulders remain. Peanut branches are added on either side. You can recognise the jar without its label.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "It's a three-step process. First, draw the subject in fine engraving lines on a parchment ground, keeping a little of the original photo's colour. Then layer concentric rings, cross axes and starbursts behind it. Finish with a short classical caption or a number, or a small sectional drawing around the edges, and the object becomes a plate from an old book.",
+    "trick_prompt": "Fine pen-and-engraving linework on a parchment ground, simplified subject centred, concentric rings, cross axes and starbursts layered behind it; retain a little of the image's original colour, with narrow classical short titles, numbers or small symbol annotations around the edges.",
+    "when": "Use it for close-up still lifes with clear textures and structural details: old tree bark, a chunky jumper, a jar of sauce or tools close at hand.",
     "tagline": "Reduces the subject of your photo to one small research emblem in fine engraved line on parchment tones.",
     "look": "Your photo stays; the subject keeps only one outline, one structural relationship, one symbol and one memorable detail, drawn in fine pen-engraving and antique ink lines with slightly irregular edges, printmaking texture and visible handwork. A few halos, proportion lines, axes, geometric construction or small classical ornaments may be added, but the whole reads as a standalone symbol, not a shrunken illustration. The ground is warm ivory and parchment with ochre, dark brown and ink black, and only a little cobalt, vermilion or teal for research marks. The emblem is small in wide whitespace, with a line of narrow, elegant lettering like a museum label or an old book index.",
     "traits": ["Classical line drawing", "Scholarly emblem", "Parchment tones", "Museum label", "Extreme whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "収蔵の紋章",
-    "tagline": "写真の主役を、古の学者が記録したような、羊皮紙色に細い彫り線で描いた研究の紋章にします。",
+    "name": "星形の光と円環・銅版画風の刻線・博物誌の図版",
+    "old_name": "収蔵の紋章",
+    "open": "スーパーで売っているピーナッツバターの瓶と、回路基板をはんだ付けする手。そこに星図のような円環と番号が添えられています。日用品が絵になると、珍しい標本のように測られ、記録されるんです。",
+    "points": [
+      {
+        "title": "はんだごてにも古書の注記",
+        "text": "はんだ付けの絵は、元の写真では雑然とした机で回路基板をはんだ付けしている場面です。絵には赤い柄のはんだごてを握る手が残り、英語で「THE SOLDERING HAND」（はんだ付けする手）と題され、番号も添えられています。古書のような注記と部分図が並ぶと、修理の作業まで本格的な実験記録に見えてきます。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "無地の瓶でも見分けられる",
+        "text": "ピーナッツバターの瓶の華やかなラベルは消えて無地になり、瓶は茶色のインクの細い線で描かれています。それでも深緑色の筋入りのふたと、丸みのある肩は残っています。両脇にピーナッツの枝を添えると、ラベルがなくてもあの瓶だと見分けられます。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "手順は3つです。まず、主役を羊皮紙にペンで描いた銅版画風の刻線で表し、元の写真の色を少し残します。次に背後へ円環、十字の軸線、星形の光を重ね、最後に周囲へ古典的な短い番号や断面図を添えると、品物が古書の図版に見えてきます。",
+    "trick_prompt": "羊皮紙の地にペンで描いた銅版画風の刻線図。主役は簡略化して中央に置き、背後に同心円、十字の軸線、星形の光を重ねる。元の写真の色を少し残し、周囲に細い文字で組んだ古典的な短いタイトル、番号、小さな記号の注記を添える。",
+    "when": "質感や構造の細部がはっきりした静物のクローズアップに向いています。古い木の樹皮、ざっくり編んだセーター、調味料の瓶、手元の道具などです。",
+    "tagline": "写真の主役を、古代の学者が記録したような、羊皮紙色の地に細い刻線で描く小さな研究徽章へとまとめます。",
     "look": "元の写真は残し、主役は輪郭ひとつ、構造の関係ひとつ、象徴ひとつ、記憶に残る点ひとつだけにして、細いペンの彫り線と古典的な墨線で描きます。縁は少し不揃いで、版画の質感と手仕事の跡が残ります。円い光輪、比例線、軸線、幾何学の補助線、小さな古典文様を少し添えることもありますが、全体は縮小したイラストではなく独立した記号です。地は温かなアイボリーと羊皮紙色に黄土、焦げ茶、墨黒を合わせ、コバルト、朱、ティールは研究の印としてわずかに使うだけです。紋章は小さく余白は大きく、博物館のラベルや古書の索引のような細身で優美な文字が一行添えられます。",
-    "traits": ["古典の線描", "知の紋章", "羊皮紙の色", "博物館のラベル", "大胆な余白"],
+    "traits": ["古典的な線画", "学術的な徽章", "羊皮紙色", "博物館のラベル", "大胆な余白"],
     "good": [
       "研究し記録する価値のある対象：貝殻、甲虫、骨董品、薬草",
       "比率と構造がはっきりした建物や器具：アーチ橋、アストロラーベ、ヴァイオリン",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "소장 문장",
-    "tagline": "사진 속 주인공을 옛 학자가 기록한 듯, 양피지 색 위에 가는 조각 선으로 그린 연구 문장으로 만듭니다.",
+    "name": "별 모양 광채 고리 · 동판화풍 새김선 · 자연사 도판",
+    "old_name": "소장 문장",
+    "open": "슈퍼마켓의 땅콩버터 병과 회로 기판을 납땜하는 손에 별자리판 같은 원환과 번호가 붙었어요. 일상용품이 그림 속에 들어오자 희귀한 표본처럼 측정하고 기록한 대상이 됐어요.",
+    "points": [
+      {
+        "title": "납땜 인두에도 고서풍 주석",
+        "text": "원본 사진에는 어수선한 책상 앞에서 회로 기판을 납땜하는 사람이 있어요. 그림에는 빨간 손잡이 인두를 쥔 손이 남아 있고, 옆에는 영어 제목 'THE SOLDERING HAND'(납땜하는 손)와 번호가 붙었어요. 고서풍 주석과 세부 삽화가 어우러져, 수리 작업이 진지한 실험처럼 보이게 됐어요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "수수한 병도 알아볼 수 있어요",
+        "text": "땅콩버터 병의 화려한 상표는 민무늬 병으로 바뀌었어요. 병은 갈색 잉크의 가는 선으로 그렸지만, 짙은 초록색 세로 홈이 난 뚜껑과 둥근 어깨 윤곽은 남겼어요. 양쪽에 땅콩 가지를 더하니 상표가 없어도 땅콩버터 병인 걸 알아볼 수 있어요.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "방법은 세 단계예요. 먼저 주인공을 양피지 위에 펜으로 동판화처럼 새긴 듯한 선화로 그리고, 원래 색을 조금 남겨요. 다음으로 뒤에 원환과 십자 축선, 별 모양의 광채를 겹쳐요. 마지막으로 가장자리에 고전풍의 짧은 번호나 단면 그림을 배치하면 사물이 고서 도판처럼 보여요.",
+    "trick_prompt": "양피지 바탕의 펜 동판화 선각 그림, 주인공은 단순화해 중앙에 배치, 뒤에 동심원과 십자 축선 및 별 모양 광채를 겹침; 원래 색을 조금 남기고, 가장자리에 가늘고 고전적인 짧은 제목, 번호 또는 작은 기호 주석을 배치.",
+    "when": "질감이 선명하고 구조적 세부가 있는 정물 클로즈업을 찍을 때 써요. 오래된 나무껍질, 짜임이 도드라진 스웨터, 소스 병이나 곁에 둔 도구가 잘 어울려요.",
+    "tagline": "사진 속 주인공을 고대 학자가 기록한 듯한 양피지색 바탕에 가는 선으로 새긴 작은 연구 엠블럼 하나로 담아내요.",
     "look": "원본 사진은 남기고, 주인공은 윤곽 하나, 구조 관계 하나, 상징 하나, 기억할 점 하나만 남겨 가는 펜 조각 선과 고전적인 먹선으로 그립니다. 가장자리는 조금 불규칙하고 판화 질감과 손작업 흔적이 남습니다. 둥근 후광, 비례선, 축선, 기하학 보조선, 작은 고전 문양을 조금 더할 수 있지만, 전체는 축소된 일러스트가 아니라 독립된 심벌입니다. 바탕은 따뜻한 상아색과 양피지 색에 황토, 짙은 갈색, 먹색을 쓰고, 코발트, 주홍, 청록은 연구 표시로만 조금 씁니다. 문장은 작고 여백은 넓으며, 박물관 라벨이나 옛 책 색인 같은 가늘고 우아한 글자가 한 줄 붙습니다.",
-    "traits": ["고전 선화", "지식의 문장", "양피지 색", "박물관 라벨", "극단적 여백"],
+    "traits": ["고전 선화", "학술 엠블럼", "양피지색", "박물관 라벨", "극단적인 여백"],
     "good": [
       "연구하고 기록할 만한 대상: 조개껍데기, 딱정벌레, 골동품, 약초",
       "비례와 구조가 뚜렷한 건물이나 기구: 아치교, 아스트롤라베, 바이올린",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "شعار المخطوطة",
-    "tagline": "يختصر العنصر الرئيسي في صورتك في شعار بحثي صغير بخطوط محفورة رفيعة على ألوان الرق.",
+    "name": "حلقة نجمية · حفر نحاسي · لوحة تاريخ طبيعي",
+    "old_name": "شعار المخطوطة",
+    "open": "مرطبان زبدة الفول السوداني ويد تلحم لوحة إلكترونية، وقد أحاطت بهما حلقات كأنها من خريطة نجوم وأرقام. ما إن تدخل الأشياء اليومية في الصورة حتى تُعامَل كعينات نادرة يجري رسمها وقياسها.",
+    "points": [
+      {
+        "title": "حتى كاوية اللحام تستحق تعليقاً من كتاب قديم",
+        "text": "في الصورة الأصلية، شخص يلحم لوحة إلكترونية أمام طاولة مزدحمة. احتفظت الصورة النهائية بيد تمسك كاوية لحام ذات مقبض أحمر، وبجوارها عنوان بالإنجليزية: «THE SOLDERING HAND» (اليد التي تلحم)، ورقم. وبفضل الرسوم التي تعرض التفاصيل عن قرب والتعليق المكتوب على طريقة الكتب القديمة، يبدو عمل الإصلاح كأنه تجربة علمية جادة.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "يمكن تمييز العبوة حتى بلا ملصق",
+        "text": "استُبدلت العلامة المزخرفة على مرطبان زبدة الفول السوداني بسطح عادي، ورُسم المرطبان بخطوط دقيقة بحبر بني، مع الإبقاء على الغطاء الأخضر الداكن ذي الحزوز وعلى شكل العبوة ذي الكتفين المستديرين. ثم أُضيفت أغصان فول سوداني على الجانبين؛ وهكذا يمكن تمييز مرطبان زبدة الفول السوداني حتى من دون علامته.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "تتكوّن الطريقة من ثلاث خطوات: يُرسم العنصر أولاً بخطوط محفورة بالقلم على ورق يشبه الرق، مع الاحتفاظ بقدر قليل من ألوان الصورة الأصلية. ثم تُضاف خلفه حلقات دائرية متحدة المركز ومحاور متقاطعة وأشكال نجمية مشعّة. وأخيراً توضع حوله أرقام قصيرة بطابع كلاسيكي أو رسومات مقطعية صغيرة، فيبدو العنصر كأنه لوحة من كتاب قديم.",
+    "trick_prompt": "رسم بخطوط محفورة بالقلم على خلفية تشبه الرق، تبسيط العنصر ووضعه في الوسط، وإضافة حلقات دائرية متحدة المركز ومحاور متقاطعة وأشكال نجمية مشعّة خلفه؛ الاحتفاظ بقدر قليل من ألوان الصورة الأصلية، وإضافة عنوان قصير بحروف كلاسيكية رفيعة وأرقام أو رموز توضيحية صغيرة حوله.",
+    "when": "استخدم هذا الأسلوب عند تصوير لقطات قريبة لأشياء ساكنة ذات ملمس واضح وتفاصيل بنيوية: لحاء شجرة قديمة، أو كنزة صوفية خشنة، أو مرطبان صلصة، أو أدوات قريبة منك.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شارة بحثية صغيرة، كأن عالماً قديماً وثّقه بخطوط دقيقة محفورة على خلفية بلون الرق.",
     "look": "تبقى صورتك، ولا يبقى من العنصر إلا خط خارجي واحد وعلاقة بنيوية واحدة ورمز واحد وتفصيلة تُذكر، تُرسم بخطوط قلم رفيعة كالحفر وحبر عتيق، بحواف غير منتظمة قليلاً وملمس الطباعة الفنية وأثر اليد. قد تُضاف هالة أو خطوط نِسب أو محور أو إنشاء هندسي أو زخرفة كلاسيكية صغيرة، لكن المجموع رمز مستقل لا رسم مصغّر. الخلفية عاجية دافئة بلون الرق مع المغرة والبني الداكن والأسود الحبري، ولا يُستعمل الكوبالت أو القرمزي أو الأزرق المخضر إلا قليلاً كعلامات بحث. الشعار صغير وسط فراغ واسع، ومعه سطر بحروف ضيقة أنيقة كبطاقة متحف أو فهرس كتاب قديم.",
-    "traits": ["رسم خطي كلاسيكي", "شعار معرفي", "ألوان الرق", "بطاقة متحف", "فراغ واسع جداً"],
+    "traits": ["رسم خطي كلاسيكي", "شارة علمية", "لون الرق", "بطاقة تعريف في المتحف", "مساحة سلبية واسعة"],
     "good": [
       "أشياء تستحق الدراسة والتوثيق: صدفة، خنفساء، تحفة قديمة، عشبة طبية",
       "مبانٍ أو أدوات واضحة النسب والبنية: جسر مقوّس، أسطرلاب، كمان",
